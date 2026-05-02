@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+dataset/gallery/*
+dataset/probe/*
+dataset/unknown/*
+!dataset/gallery/.gitkeep
+!dataset/probe/.gitkeep
+!dataset/unknown/.gitkeep
